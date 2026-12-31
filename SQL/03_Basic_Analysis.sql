@@ -39,3 +39,46 @@
 --     customers
 -- WHERE
 --     customer_city = 'sao paulo';
+
+
+
+
+-- Orders Analysis
+-- 6) Retrieve the total number of orders.
+-- SELECT 
+--     COUNT(order_id) AS total_order
+-- FROM
+--     orders;
+
+-- 7) Count the number of orders according to their order status.
+-- SELECT 
+--     order_status, COUNT(order_id) AS number_of_order
+-- FROM
+--     orders
+-- GROUP BY order_status;
+
+
+-- 8) Identify the most common order status.
+-- SELECT 
+--     order_status, COUNT(*) AS common_order
+-- FROM
+--     orders
+-- GROUP BY order_status
+-- ORDER BY common_order DESC
+-- LIMIT 1;
+
+-- 9) Find the earliest and latest order purchase dates.
+-- SELECT 
+--     MAX(order_purchase_timestamp) AS earliest_purchase,
+--     MIN(order_purchase_timestamp) AS latest_purchase
+-- FROM
+--     orders;
+
+
+-- 10)  Retrieve the latest 20 orders
+-- SELECT 
+--     order_id
+-- FROM
+--     orders
+-- ORDER BY order_id DESC
+-- LIMIT 20;
